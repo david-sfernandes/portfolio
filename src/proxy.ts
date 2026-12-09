@@ -1,7 +1,7 @@
 import Negotiator from "negotiator";
-import { NextRequest, NextResponse } from "next/server";
+import { type NextRequest, NextResponse } from "next/server";
 
-let locales = ["en-US", "pt-BR"];
+const locales = ["en-US", "pt-BR"];
 // Get the preferred locale, similar to the above or using a library
 function getLocale(request: NextRequest) {
   // Convert the web Headers object to a plain record expected by Negotiator's types

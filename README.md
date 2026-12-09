@@ -1,36 +1,45 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Portfolio — David Fernandes
 
-## Getting Started
+Portfólio pessoal bilíngue (pt-BR / en-US) feito com Next.js (App Router).
 
-First, run the development server:
+## Stack
+
+- **Next.js 16** (Turbopack, React Compiler) + **React 19**
+- **Tailwind CSS 4** — tokens de cor em `src/app/globals.css`
+- **motion** — animações de entrada dos cards
+- **next-themes** — tema claro/escuro via `data-theme`
+- **Headless UI** — menu de opções no mobile
+- **lucide-react** — ícones
+- **react-markdown** — textos dos dicionários aceitam Markdown (negrito etc.)
+- **Biome** — lint + format
+
+## Scripts
 
 ```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+pnpm dev      # servidor de desenvolvimento
+pnpm build    # build de produção
+pnpm start    # serve o build
+pnpm lint     # biome check
+pnpm format   # biome format --write
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## Estrutura
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+```
+src/
+├── app/[lang]/        # rota única por idioma (layout, page, carregamento dos dicionários)
+├── proxy.ts           # redireciona "/" para o idioma preferido do navegador
+├── components/        # uma pasta por seção (header, home, about, projects, contact)
+├── data/              # projects.json e tech.json — conteúdo exibido nas seções
+├── dictionaries/      # textos da interface em pt-BR e en-US
+└── types/types.ts     # tipos compartilhados (Project, Dictionary)
+public/
+├── projects/          # capas dos projetos
+└── tech/              # logos das tecnologias
+```
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+### Conteúdo
 
-## Learn More
-
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+- **Textos da interface:** `src/dictionaries/*.json`. O tipo `Dictionary` é inferido de `pt-BR.json`, então chaves novas devem ser adicionadas nos dois arquivos.
+- **Projetos:** `src/data/projects.json` (nome e descrição em `pt`/`en`, imagem em `public/projects/`).
+- **Tecnologias:** `src/data/tech.json` (logo em `public/tech/`).

@@ -1,9 +1,9 @@
 "use client";
+import { div as Div } from "motion/react-client";
 import Image from "next/image";
+import { useTheme } from "next-themes";
 import CardText from "./card-text";
 import CardTitle from "./card-title";
-import { div as Div } from "motion/react-client";
-import { useTheme } from "next-themes";
 
 export default function CardStack({
   className,

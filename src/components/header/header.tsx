@@ -1,8 +1,8 @@
 "use client";
-import { PropsWithDictionary } from "@/types/types";
 import { MoonIcon, SunIcon } from "lucide-react";
-import { useTheme } from "next-themes";
 import Link from "next/link";
+import { useTheme } from "next-themes";
+import type { PropsWithDictionary } from "@/types/types";
 
 export default function Header({
   dictionary,
@@ -21,6 +21,7 @@ export default function Header({
 
       <div className="left-side">
         <button
+          type="button"
           onClick={() => setTheme(theme === "light" ? "dark" : "light")}
           className="theme-btn"
         >

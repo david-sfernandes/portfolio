@@ -1,5 +1,5 @@
-import { PropsWithDictionary } from "@/types/types";
 import projects from "@/data/projects.json";
+import type { PropsWithDictionary } from "@/types/types";
 import SectionDescription from "../ui/section-description";
 import TitleNode from "../ui/title-node";
 import CardProject from "./card-project";

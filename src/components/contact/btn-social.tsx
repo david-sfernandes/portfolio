@@ -1,5 +1,5 @@
 import { SquareArrowOutUpRight } from "lucide-react";
-import { PropsWithChildren } from "react";
+import type { PropsWithChildren } from "react";
 
 export default function BtnSocial({
   children,

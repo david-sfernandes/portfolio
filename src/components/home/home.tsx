@@ -1,6 +1,6 @@
-import { PropsWithDictionary } from "@/types/types";
-import Image from "next/image";
 import { div as Div } from "motion/react-client";
+import Image from "next/image";
+import type { PropsWithDictionary } from "@/types/types";
 
 export default function Home({ dictionary }: PropsWithDictionary) {
   return (

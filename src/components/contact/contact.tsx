@@ -1,7 +1,7 @@
-import { PropsWithDictionary } from "@/types/types";
-import Image from "next/image";
-import BtnSocial from "./btn-social";
 import { section as Section } from "motion/react-client";
+import Image from "next/image";
+import type { PropsWithDictionary } from "@/types/types";
+import BtnSocial from "./btn-social";
 
 export default function Contact({ dictionary }: PropsWithDictionary) {
   return (

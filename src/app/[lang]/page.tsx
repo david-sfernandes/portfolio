@@ -1,10 +1,10 @@
+import { notFound } from "next/navigation";
 import About from "@/components/about/about";
 import Contact from "@/components/contact/contact";
 import Header from "@/components/header/header";
 import Home from "@/components/home/home";
 import OptionNode from "@/components/option-node/option-node";
 import Projects from "@/components/projects/projects";
-import { notFound } from "next/navigation";
 import { getDictionary, hasLocale } from "./dictionaries";
 
 export default async function Page({ params }: PageProps<"/[lang]">) {

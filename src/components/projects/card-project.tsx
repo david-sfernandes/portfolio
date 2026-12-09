@@ -1,10 +1,10 @@
 "use client";
-import { Project } from "@/types/types";
 import { ArrowUpRightFromSquareIcon } from "lucide-react";
 import { div as Div } from "motion/react-client";
 import Image from "next/image";
-import TechNode from "./tech-node";
 import { useTheme } from "next-themes";
+import type { Project } from "@/types/types";
+import TechNode from "./tech-node";
 
 export default function CardProject({
   project,

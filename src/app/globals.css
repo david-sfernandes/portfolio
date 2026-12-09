@@ -10,7 +10,7 @@
   --card-background: white;
 }
 
-@custom-variant dark (&:where([data-theme=dark], [data-theme=dark] *));
+@custom-variant dark (&:where([data-theme="dark"], [data-theme="dark"] *));
 
 [data-theme="dark"] {
   --background: hsl(0, 0%, 10%);

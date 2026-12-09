@@ -1,8 +1,8 @@
 "use client";
-import { PropsWithDictionary } from "@/types/types";
 import { Menu, MenuButton, MenuItem, MenuItems } from "@headlessui/react";
 import { EllipsisIcon, LanguagesIcon, MoonIcon, SunIcon } from "lucide-react";
 import { useTheme } from "next-themes";
+import type { PropsWithDictionary } from "@/types/types";
 
 export default function OptionNode({
   dictionary,
@@ -21,6 +21,7 @@ export default function OptionNode({
         >
           <MenuItem>
             <button
+              type="button"
               onClick={() => setTheme(theme === "light" ? "dark" : "light")}
               className="rounded-xl px-2.5 py-2 pr-3.5 flex gap-4 hover:bg-foreground/15 w-full items-center"
             >

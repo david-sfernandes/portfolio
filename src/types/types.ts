@@ -14,4 +14,9 @@ export type Project = {
   image_url: string;
 };
 
-export type PropsWithDictionary = { dictionary: Record<string, Any> };
+import type ptBR from "@/dictionaries/pt-BR.json";
+
+/** Shape of a locale dictionary, inferred from the pt-BR source of truth. */
+export type Dictionary = typeof ptBR;
+
+export type PropsWithDictionary = { dictionary: Dictionary };

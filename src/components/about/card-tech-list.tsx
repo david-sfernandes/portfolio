@@ -1,8 +1,8 @@
-import tech_list from "@/data/tech.json";
+import { div as Div } from "motion/react-client";
 import Image from "next/image";
+import tech_list from "@/data/tech.json";
 import CardText from "./card-text";
 import CardTitle from "./card-title";
-import { div as Div } from "motion/react-client";
 
 export default function CardTechList({
   className,
@@ -37,11 +37,11 @@ export default function CardTechList({
             width: `${TECH_LIST_WIDTH}rem`,
           }}
         >
-          {tech_list.data.map((item, i) => (
-            <Box key={`${i}-tech1`} image={item.image} name={item.name} />
+          {tech_list.data.map((item) => (
+            <Box key={`${item.name}-a`} image={item.image} name={item.name} />
           ))}
-          {tech_list.data.map((item, i) => (
-            <Box key={`${i}-tech2`} image={item.image} name={item.name} />
+          {tech_list.data.map((item) => (
+            <Box key={`${item.name}-b`} image={item.image} name={item.name} />
           ))}
         </div>
       </div>
