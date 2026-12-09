@@ -66,7 +66,7 @@
     },
     {
       "name": "Firabase",
-      "image": "firabase.svg"
+      "image": "firebase.svg"
     },
     {
       "name": "Jest",
@@ -74,7 +74,7 @@
     },
     {
       "name": "PostgreSQL",
-      "image": "portgres.svg"
+      "image": "postgres.svg"
     },
     {
       "name": "VScode",

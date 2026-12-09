@@ -1,7 +1,5 @@
-"use client";
 import { div as Div } from "motion/react-client";
 import Image from "next/image";
-import { useTheme } from "next-themes";
 import CardText from "./card-text";
 import CardTitle from "./card-title";
 
@@ -11,15 +9,15 @@ export default function CardStack({
   text,
   img,
   imgDark,
+  imgAlt,
 }: {
   className: string;
   title: string;
   text: string;
   img: string;
   imgDark: string;
+  imgAlt: string;
 }) {
-  const { theme } = useTheme();
-
   return (
     <Div
       initial={{ scale: 0.9, opacity: 0 }}
@@ -37,12 +35,20 @@ export default function CardStack({
           <CardText>{text}</CardText>
         </div>
         <div className="size-20 md:size-25 shrink-0 overflow-hidden block">
+          {/* Swapped with CSS so the server render matches the theme */}
           <Image
-            src={theme === "light" ? img : imgDark}
+            src={img}
             width={230}
             height={230}
-            className="object-cover size-full"
-            alt="server image"
+            className="object-cover size-full dark:hidden"
+            alt={imgAlt}
+          />
+          <Image
+            src={imgDark}
+            width={230}
+            height={230}
+            className="object-cover size-full hidden dark:block"
+            alt={imgAlt}
           />
         </div>
       </div>

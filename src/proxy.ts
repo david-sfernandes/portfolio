@@ -1,25 +1,17 @@
 import Negotiator from "negotiator";
 import { type NextRequest, NextResponse } from "next/server";
+import { defaultLocale, locales } from "@/lib/i18n";
 
-const locales = ["en-US", "pt-BR"];
-// Get the preferred locale, similar to the above or using a library
+/** Picks the best supported locale from the Accept-Language header. */
 function getLocale(request: NextRequest) {
-  // Convert the web Headers object to a plain record expected by Negotiator's types
-  const headersObj: Record<string, string> = {};
-  request.headers.forEach((value, key) => {
-    headersObj[key] = value;
-  });
+  // Negotiator expects a plain record, not a Headers object
+  const headers = Object.fromEntries(request.headers);
+  const negotiator = new Negotiator({ headers });
 
-  const negotiator = new Negotiator({ headers: headersObj });
-  const supportedLocales = ["en-US", "pt-BR"];
-  const defaultLocale = "pt-BR";
-
-  // Use Negotiator to pick the best locale, fallback to defaultLocale
-  return negotiator.language(supportedLocales) ?? defaultLocale;
+  return negotiator.language([...locales]) ?? defaultLocale;
 }
 
 export function proxy(request: NextRequest) {
-  // Check if there is any supported locale in the pathname
   const { pathname } = request.nextUrl;
   const pathnameHasLocale = locales.some(
     (locale) => pathname.startsWith(`/${locale}/`) || pathname === `/${locale}`,
@@ -27,20 +19,12 @@ export function proxy(request: NextRequest) {
 
   if (pathnameHasLocale) return;
 
-  // Redirect if there is no locale
-  const locale = getLocale(request);
-  request.nextUrl.pathname = `/${locale}${pathname}`;
-
-  // e.g. incoming request is /products
-  // The new URL is now /en-US/products
+  // e.g. "/" -> "/pt-BR"
+  request.nextUrl.pathname = `/${getLocale(request)}${pathname}`;
   return NextResponse.redirect(request.nextUrl);
 }
 
 export const config = {
-  matcher: [
-    // Skip all internal paths (_next)
-    "/",
-    // Optional: only run on root (/) URL
-    // '/'
-  ],
+  // Only the root needs a redirect; every page lives under /[lang]
+  matcher: ["/"],
 };

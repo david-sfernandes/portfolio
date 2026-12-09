@@ -5,7 +5,8 @@ import Header from "@/components/header/header";
 import Home from "@/components/home/home";
 import OptionNode from "@/components/option-node/option-node";
 import Projects from "@/components/projects/projects";
-import { getDictionary, hasLocale } from "./dictionaries";
+import { hasLocale } from "@/lib/i18n";
+import { getDictionary } from "./dictionaries";
 
 export default async function Page({ params }: PageProps<"/[lang]">) {
   const { lang } = await params;
@@ -14,10 +15,7 @@ export default async function Page({ params }: PageProps<"/[lang]">) {
   const dict = await getDictionary(lang);
 
   return (
-    <div
-      className="flex flex-col min-h-screen font-sans scroll-smooth gap-10"
-      suppressHydrationWarning
-    >
+    <div className="flex flex-col min-h-screen scroll-smooth gap-10">
       <Header dictionary={dict} selectedLanguage={lang} />
       <Home dictionary={dict} />
       <About dictionary={dict} />

@@ -25,6 +25,7 @@ export default function About({ dictionary }: PropsWithDictionary) {
           className="md:row-start-3"
           img="/server.svg"
           imgDark="/server-white.svg"
+          imgAlt={dictionary.skills.backend.imageAlt}
         />
         <CardStack
           title={dictionary.skills.frontend.title}
@@ -32,6 +33,7 @@ export default function About({ dictionary }: PropsWithDictionary) {
           className="md:row-start-3 md:col-start-2"
           img="/frontend.svg"
           imgDark="/frontend-white.svg"
+          imgAlt={dictionary.skills.frontend.imageAlt}
         />
         <CardTechList
           className="sm:col-span-2 md:col-span-1 md:row-span-3 md:col-start-3"

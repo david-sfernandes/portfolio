@@ -1,23 +1,24 @@
-"use client";
 import { ArrowUpRightFromSquareIcon } from "lucide-react";
 import { div as Div } from "motion/react-client";
 import Image from "next/image";
-import { useTheme } from "next-themes";
-import type { Project } from "@/types/types";
+import { contentKey, type Locale } from "@/lib/i18n";
+import type { Dictionary, Project } from "@/types/types";
 import TechNode from "./tech-node";
 
 export default function CardProject({
   project,
   selectedLanguage,
+  labels,
   index,
 }: {
   project: Project;
-  selectedLanguage: string;
+  selectedLanguage: Locale;
+  labels: Dictionary["projects"];
   index: number;
 }) {
-  const { theme } = useTheme();
-  const LANGUAGE: "pt" | "en" = selectedLanguage === "en-US" ? "en" : "pt";
+  const lang = contentKey(selectedLanguage);
   const duration = 0.4 + index * 0.1;
+  const name = project.name[lang];
 
   return (
     <Div
@@ -36,11 +37,11 @@ export default function CardProject({
           src={project.image_url}
           width={440}
           height={640}
-          alt="imagem projeto"
+          alt={`${labels.imageAlt}: ${name}`}
         />
       </div>
-      <h5>{project.name[LANGUAGE]}</h5>
-      <p>{project.description[LANGUAGE]}</p>
+      <h5>{name}</h5>
+      <p>{project.description[lang]}</p>
       <div className="tech-list">
         {project.tech_list.map((tech) => (
           <TechNode key={`${project.id}-${tech.toLowerCase()}`}>
@@ -49,33 +50,35 @@ export default function CardProject({
         ))}
       </div>
       <div className="flex w-full gap-2.5">
-        <a href={project.url} className="visit-btn" title="Visitar">
-          Visitar{" "}
-          <ArrowUpRightFromSquareIcon className="text-background/80 size-4.5 mt-0.5" />
+        <a href={project.url} className="visit-btn">
+          {labels.visit}
+          <ArrowUpRightFromSquareIcon
+            className="text-background/80 size-4.5 mt-0.5"
+            aria-hidden
+          />
         </a>
         {project.repository_url && (
           <a
             href={project.repository_url}
             className="repo-btn"
-            title="Repositório GitHub"
+            aria-label={labels.repository}
+            title={labels.repository}
           >
-            {theme === "light" ? (
-              <Image
-                src="/github.svg"
-                width={24}
-                height={24}
-                className="size-6"
-                alt="github"
-              />
-            ) : (
-              <Image
-                src="/github-white.svg"
-                width={24}
-                height={24}
-                className="size-6"
-                alt="github"
-              />
-            )}
+            {/* Swapped with CSS so the server render matches the theme */}
+            <Image
+              src="/github.svg"
+              width={24}
+              height={24}
+              className="size-6 dark:hidden"
+              alt=""
+            />
+            <Image
+              src="/github-white.svg"
+              width={24}
+              height={24}
+              className="size-6 hidden dark:block"
+              alt=""
+            />
           </a>
         )}
       </div>

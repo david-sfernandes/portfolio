@@ -1,4 +1,8 @@
 {
+  "meta": {
+    "title": "Portfolio - David Fernandes",
+    "description": "Portfolio of David Fernandes, Full Stack developer."
+  },
   "navigation": {
     "home": "Home",
     "about": "About",
@@ -7,7 +11,8 @@
   },
   "home": {
     "title": "Full Stack\nDeveloper",
-    "description": "I am a Full Stack Developer, passionate about technology and building functional applications.\nThis website brings together some of my main projects and experiences."
+    "description": "I am a Full Stack Developer, passionate about technology and building functional applications.\nThis website brings together some of my main projects and experiences.",
+    "photoAlt": "Profile photo of David Fernandes"
   },
   "about": {
     "title": "About Me",
@@ -18,11 +23,13 @@
   "skills": {
     "backend": {
       "title": "Back-End",
-      "description": "I work on back-end development, creating APIs, services, and integrations that support modern applications."
+      "description": "I work on back-end development, creating APIs, services, and integrations that support modern applications.",
+      "imageAlt": "Server illustration"
     },
     "frontend": {
       "title": "Front-End",
-      "description": "I develop modern and responsive interfaces, always prioritizing usability, performance, and visual quality."
+      "description": "I develop modern and responsive interfaces, always prioritizing usability, performance, and visual quality.",
+      "imageAlt": "Interface illustration"
     }
   },
   "technologies": {
@@ -31,15 +38,23 @@
   },
   "projects": {
     "title": "Projects",
-    "subtitle": "Discover some of the persona\nand professional projects I have created"
+    "subtitle": "Discover some of the personal\nand professional projects I have created",
+    "visit": "Visit",
+    "repository": "GitHub repository",
+    "imageAlt": "Project image"
   },
   "contact": {
     "title": "Follow me\nhere",
     "copyright": "© 2026 David Fernandes - All rights reserved"
   },
   "options": {
+    "label": "Options",
     "theme": "Theme",
     "language": "Language",
     "currentLanguage": "EN"
+  },
+  "header": {
+    "toggleTheme": "Toggle theme",
+    "switchLanguage": "Switch language to Portuguese"
   }
 }

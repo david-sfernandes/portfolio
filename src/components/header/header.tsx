@@ -1,14 +1,15 @@
 "use client";
-import { MoonIcon, SunIcon } from "lucide-react";
 import Link from "next/link";
 import { useTheme } from "next-themes";
+import { type Locale, otherLocale } from "@/lib/i18n";
 import type { PropsWithDictionary } from "@/types/types";
+import ThemeIcon from "../ui/theme-icon";
 
 export default function Header({
   dictionary,
   selectedLanguage,
-}: PropsWithDictionary & { selectedLanguage: string }) {
-  const { theme, setTheme } = useTheme();
+}: PropsWithDictionary & { selectedLanguage: Locale }) {
+  const { resolvedTheme, setTheme } = useTheme();
 
   return (
     <header>
@@ -22,21 +23,29 @@ export default function Header({
       <div className="left-side">
         <button
           type="button"
-          onClick={() => setTheme(theme === "light" ? "dark" : "light")}
+          onClick={() => setTheme(resolvedTheme === "dark" ? "light" : "dark")}
           className="theme-btn"
+          aria-label={dictionary.header.toggleTheme}
+          title={dictionary.header.toggleTheme}
         >
-          {theme === "light" ? (
-            <MoonIcon className="size-6" />
-          ) : (
-            <SunIcon className="size-6" />
-          )}
+          <ThemeIcon className="size-6" />
         </button>
         <Link
           className="language-options"
-          href={selectedLanguage === "pt-BR" ? "/en-US" : "/pt-BR"}
+          href={`/${otherLocale(selectedLanguage)}`}
+          aria-label={dictionary.header.switchLanguage}
+          title={dictionary.header.switchLanguage}
         >
-          <p className="active rounded-l-full">PT</p>
-          <p className="rounded-r-full">EN</p>
+          <span
+            className={`rounded-l-full ${selectedLanguage === "pt-BR" ? "active" : ""}`}
+          >
+            PT
+          </span>
+          <span
+            className={`rounded-r-full ${selectedLanguage === "en-US" ? "active" : ""}`}
+          >
+            EN
+          </span>
         </Link>
       </div>
     </header>

@@ -1,4 +1,8 @@
 {
+  "meta": {
+    "title": "Portfolio - David Fernandes",
+    "description": "Portfólio de David Fernandes, desenvolvedor Full Stack."
+  },
   "navigation": {
     "home": "Home",
     "about": "Sobre",
@@ -7,39 +11,50 @@
   },
   "home": {
     "title": "Desenvolvedor\nFull Stack",
-    "description": "Sou desenvolvedor Full Stack, apaixonado por tecnologia e por construir aplicações funcionais.\nEste site reúne alguns dos meus principais projetos e experiências."
+    "description": "Sou desenvolvedor Full Stack, apaixonado por tecnologia e por construir aplicações funcionais.\nEste site reúne alguns dos meus principais projetos e experiências.",
+    "photoAlt": "Foto de perfil de David Fernandes"
   },
   "about": {
     "title": "Sobre Mim",
-    "subtitle": "Aqui estão algumas caracteristicas \nminhas e ferramentas que uso",
+    "subtitle": "Aqui estão algumas características \nminhas e ferramentas que uso",
     "cta": "Aprenda mais sobre mim",
     "description": "Sou desenvolvedor de software **Full Stack** com experiência na construção de aplicações web modernas e escaláveis, atuando tanto no desenvolvimento de **interfaces eficientes** e **responsivas** quanto na implementação de **backends sólidos** e **bem estruturados**. Gosto de unir lógica e criatividade para criar soluções funcionais, organizadas e com foco na experiência do usuário. Encaro a programação como uma ferramenta para resolver problemas reais e transformar necessidades em produtos através da tecnologia."
   },
   "skills": {
     "backend": {
       "title": "Back-End",
-      "description": "Atuo no desenvolvimento de back-ends, criando APIs, serviços e integrações que sustentam aplicações modernas."
+      "description": "Atuo no desenvolvimento de back-ends, criando APIs, serviços e integrações que sustentam aplicações modernas.",
+      "imageAlt": "Ilustração de servidor"
     },
     "frontend": {
       "title": "Front-End",
-      "description": "Desenvolvo interfaces modernas e responsivas, sempre priorizando usabilidade, desempenho e qualidade visual."
+      "description": "Desenvolvo interfaces modernas e responsivas, sempre priorizando usabilidade, desempenho e qualidade visual.",
+      "imageAlt": "Ilustração de interface"
     }
   },
   "technologies": {
-    "title": "Técnologias",
-    "subtitle": "Conheca algumas das técnologias que eu\nutilizo em projetos"
+    "title": "Tecnologias",
+    "subtitle": "Conheça algumas das tecnologias que eu\nutilizo em projetos"
   },
   "projects": {
     "title": "Projetos",
-    "subtitle": "Conheça alguns dos projetos\npessoais e empresariais que eu criei"
+    "subtitle": "Conheça alguns dos projetos\npessoais e empresariais que eu criei",
+    "visit": "Visitar",
+    "repository": "Repositório no GitHub",
+    "imageAlt": "Imagem do projeto"
   },
   "contact": {
     "title": "Me acompanhe\npor aqui",
     "copyright": "© 2026 David Fernandes - Todos os direitos reservados"
   },
   "options": {
+    "label": "Opções",
     "theme": "Tema",
     "language": "Idioma",
     "currentLanguage": "PT"
+  },
+  "header": {
+    "toggleTheme": "Alternar tema",
+    "switchLanguage": "Mudar idioma para inglês"
   }
 }

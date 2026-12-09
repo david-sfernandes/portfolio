@@ -23,7 +23,7 @@ export default function Home({ dictionary }: PropsWithDictionary) {
               src="/profile.jpg"
               width={256}
               height={256}
-              alt="foto perfil"
+              alt={dictionary.home.photoAlt}
               className="object-cover size-full"
             />
           </div>
