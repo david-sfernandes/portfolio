@@ -6,7 +6,7 @@ export default function TalkMarquee({ text }: { text: string }) {
   return (
     <a
       href={`mailto:${site.email}`}
-      aria-label={`${text} — ${site.email}`}
+      aria-label={`${text}: ${site.email}`}
       className="group block border-y border-border py-6 md:py-10"
     >
       <Marquee duration={30}>

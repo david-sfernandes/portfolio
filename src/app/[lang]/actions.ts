@@ -45,7 +45,7 @@ export async function sendContact(
         process.env.CONTACT_FROM_EMAIL ?? "Portfolio <onboarding@resend.dev>",
       to: process.env.CONTACT_TO_EMAIL ?? site.email,
       replyTo: values.email,
-      subject: `Portfolio — nova mensagem de ${values.name}`,
+      subject: `Portfolio: nova mensagem de ${values.name}`,
       text: `Nome: ${values.name}\nE-mail: ${values.email}\n\n${values.message}`,
     });
     if (error) {

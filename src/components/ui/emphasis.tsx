@@ -21,8 +21,7 @@ export function tokenize(text: string): Token[] {
   return tokens;
 }
 
-export const emClass =
-  "text-accent-text";
+export const emClass = "text-accent-text";
 
 /** Renders text, turning *word* into the serif-italic accent style. */
 export default function Emphasis({ children }: { children: string }) {

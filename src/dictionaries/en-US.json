@@ -1,7 +1,7 @@
 {
   "meta": {
-    "title": "David Fernandes — Full Stack Developer",
-    "description": "Portfolio of David Fernandes, a Full Stack developer building web applications, APIs and internal systems end to end."
+    "title": "David Fernandes | Full Stack Developer",
+    "description": "Portfolio of David Fernandes, Full Stack developer. Here are some of the systems and web applications I've built."
   },
   "navigation": {
     "home": "Home",
@@ -22,7 +22,7 @@
   "home": {
     "available": "Available for new projects",
     "title": "I build software\nthat *solves* real problems.",
-    "description": "I'm a Full Stack developer, passionate about technology and about building functional applications — from database modeling to the final interface.",
+    "description": "I'm a Full Stack developer, passionate about technology and about building functional applications. I have experience in every stage of the process.",
     "primaryCta": "See projects",
     "secondaryCta": "Get in touch",
     "stats": [
@@ -44,32 +44,32 @@
   },
   "about": {
     "eyebrow": "About me",
-    "title": "Technology as a tool to *solve* problems.",
+    "title": "I like to *understand* the problem before writing code.",
     "description": "I am a **Full Stack** Software Developer with experience in building modern and scalable web applications, working both on the development of **efficient** and **responsive interfaces** and on the implementation of **solid**, **well-structured backends**.\n\nI enjoy combining logic and creativity to create functional, organized solutions focused on user experience. I see programming as a tool to solve real problems and transform needs into products through technology."
   },
   "services": {
     "eyebrow": "What I do",
-    "title": "From the database to the interface, *end to end*.",
-    "description": "I take care of the whole project: architecture, back-end, front-end and deployment — with the same care in every layer.",
+    "title": "How I can *help*",
+    "description": "I take care of projects end to end. From architecture to back-end, front-end and deployment.",
     "items": [
       {
         "title": "Full Stack Development",
-        "description": "Complete web applications, from the data model to the interface, designed to grow without turning into technical debt.",
+        "description": "Complete web applications, from the database to the interface. I try to keep the code simple so it's easy to change later.",
         "tags": ["Next.js", "React", "Node.js", "TypeScript"]
       },
       {
         "title": "Back-end & APIs",
-        "description": "I work on back-end development, creating APIs, services, and integrations that support modern applications.",
+        "description": "REST and GraphQL APIs, authentication, business rules and integration with other systems.",
         "tags": ["GraphQL", "REST", "Prisma", "Authentication"]
       },
       {
         "title": "Front-end",
-        "description": "I develop modern and responsive interfaces, always prioritizing usability, performance, and visual quality.",
+        "description": "Responsive interfaces in React and Next.js, with attention to usability and performance.",
         "tags": ["React", "Tailwind CSS", "Accessibility", "Design systems"]
       },
       {
         "title": "Data & automation",
-        "description": "ETL routines, automated reports and integrations between systems that turn scattered data into useful information.",
+        "description": "ETL routines, automated reports and integrations that bring data from different systems into one place.",
         "tags": ["Python", "Airflow", "SQL", "RabbitMQ"]
       },
       {
@@ -81,7 +81,7 @@
   },
   "tools": {
     "eyebrow": "Tools",
-    "title": "The tools I *reach for* every day.",
+    "title": "The tools I *use* every day.",
     "categories": {
       "languages": "Languages",
       "frontend": "Front-end",
@@ -93,8 +93,8 @@
   },
   "projects": {
     "eyebrow": "Projects",
-    "title": "*Real* work, used every day.",
-    "description": "Some of the personal and professional projects I have created — from internal systems to SaaS products.",
+    "title": "Projects I've *worked on*",
+    "description": "Some of the personal and professional projects I've developed. From internal systems to SaaS products.",
     "visit": "Visit",
     "repository": "GitHub repository",
     "imageAlt": "Project image",
@@ -105,8 +105,8 @@
   },
   "contact": {
     "eyebrow": "Contact",
-    "title": "Shall we *build*\nsomething together?",
-    "description": "Tell me a bit about your project or opportunity. I reply within two business days.",
+    "title": "Have a project\n*in mind*?",
+    "description": "Tell me a bit about the idea or the role. I usually reply within two business days.",
     "badge": "Available for projects • Let's talk • ",
     "form": {
       "name": "Name",
@@ -117,7 +117,7 @@
       "messagePlaceholder": "What would you like to talk about?",
       "submit": "Send message",
       "sending": "Sending…",
-      "success": "Message sent! Thanks for reaching out — I'll reply soon.",
+      "success": "Message sent. Thanks! I'll get back to you as soon as I can.",
       "errors": {
         "invalid": "Please check the highlighted fields and try again.",
         "name": "Please enter your name.",
@@ -133,7 +133,7 @@
     "text": "Let's talk"
   },
   "footer": {
-    "tagline": "Full Stack developer building functional web applications, from the database to the interface.",
+    "tagline": "Full Stack developer. I build web applications, APIs and internal systems.",
     "navigation": "Navigation",
     "social": "Social",
     "copyright": "© 2026 David Fernandes. All rights reserved.",

@@ -4,15 +4,13 @@ import type { AnchorHTMLAttributes, PropsWithChildren } from "react";
 export type ButtonVariant = "primary" | "secondary" | "accent";
 
 const base =
-  "group/btn inline-flex items-center justify-center gap-2 rounded-full text-sm font-medium transition-[background-color,color,border-color,transform,box-shadow] duration-300 ease-out-soft active:scale-[0.98] disabled:pointer-events-none disabled:opacity-50";
+  "group/btn inline-flex items-center justify-center gap-2 rounded-full text-sm font-medium transition-[background-color,color,border-color,transform,box-shadow] duration-300 ease-out-soft active:scale-[0.98] disabled:pointer-events-none disabled:opacity-50 cursor-pointer";
 
 const variants: Record<ButtonVariant, string> = {
-  primary:
-    "bg-foreground text-background pl-5 pr-1.5 py-1.5 hover:shadow-[0_8px_30px_-8px_var(--glow)]",
+  primary: "bg-foreground text-background pl-5 pr-1.5 py-1.5",
   secondary:
     "border border-border-strong bg-background/60 backdrop-blur px-5 py-2.5 hover:bg-surface",
-  accent:
-    "bg-accent text-accent-foreground pl-5 pr-1.5 py-1.5 hover:shadow-[0_8px_30px_-6px_var(--glow)]",
+  accent: "bg-accent text-accent-foreground pl-5 pr-1.5 py-1.5",
 };
 
 export function buttonClass(variant: ButtonVariant = "primary", extra = "") {

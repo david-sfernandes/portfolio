@@ -59,7 +59,7 @@
 @theme {
   --ease-out-soft: cubic-bezier(0.22, 1, 0.36, 1);
 
-  --animate-marquee: marquee var(--marquee-duration, 40s) linear infinite;
+  --animate-marquee: marquee 40s linear infinite;
   --animate-spin-slow: spin 18s linear infinite;
   --animate-ping-soft: ping-soft 2.2s var(--ease-out-soft) infinite;
 

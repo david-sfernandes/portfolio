@@ -1,4 +1,4 @@
-import type { CSSProperties, ReactNode } from "react";
+import type { ReactNode } from "react";
 
 /**
  * Infinite horizontal strip. Content is rendered twice and the track slides
@@ -20,12 +20,12 @@ export default function Marquee({
     <div className={`group flex overflow-hidden mask-fade-x ${className}`}>
       <div
         className="flex w-max shrink-0 animate-marquee group-hover:[animation-play-state:paused] motion-reduce:animate-none"
-        style={
-          {
-            "--marquee-duration": `${duration}s`,
-            animationDirection: reverse ? "reverse" : "normal",
-          } as CSSProperties
-        }
+        // Set on the element itself: a var() inside the @theme animation would
+        // resolve on :root, so a per-instance duration would never apply.
+        style={{
+          animationDuration: `${duration}s`,
+          animationDirection: reverse ? "reverse" : "normal",
+        }}
       >
         <div className="flex shrink-0 items-center">{children}</div>
         <div className="flex shrink-0 items-center" aria-hidden>

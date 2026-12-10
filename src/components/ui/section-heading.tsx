@@ -29,7 +29,9 @@ export default function SectionHeading({
   return (
     <Reveal className={wrapper}>
       <div className={layout === "split" ? "" : "contents"}>
-        <Eyebrow>{eyebrow}</Eyebrow>
+        <Eyebrow variant={layout === "center" ? "centered" : "default"}>
+          {eyebrow}
+        </Eyebrow>
         <h2
           id={id}
           className="font-display text-4xl/[1.05] font-semibold tracking-[-0.035em] text-balance sm:text-5xl/[1.05] lg:text-6xl/[1.02]"
