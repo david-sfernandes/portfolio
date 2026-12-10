@@ -25,7 +25,18 @@
       ],
       "url": "https://app.terabyte.com.br/auth",
       "repository_url": "",
-      "image_url": "/projects/teradash.webp"
+      "image_url": "/projects/teradash.webp",
+      "year": "2025",
+      "status": "live",
+      "featured": true,
+      "category": {
+        "pt": "Sistema interno",
+        "en": "Internal system"
+      },
+      "summary": {
+        "pt": "Plataforma que centraliza dados de vários sistemas da empresa e automatiza relatórios e análises.",
+        "en": "Platform that centralizes data from multiple company systems and automates reports and analytics."
+      }
     },
     {
       "id": "project-2",
@@ -52,7 +63,18 @@
       ],
       "url": "https://teradoc.com.br",
       "repository_url": "",
-      "image_url": "/projects/teradoc.webp"
+      "image_url": "/projects/teradoc.webp",
+      "year": "2025",
+      "status": "live",
+      "featured": false,
+      "category": {
+        "pt": "SaaS",
+        "en": "SaaS"
+      },
+      "summary": {
+        "pt": "Sistema web para emissão e gestão de documentos de segurança do trabalho.",
+        "en": "Web system to issue and manage workplace safety documents."
+      }
     },
     {
       "id": "project-3",
@@ -78,13 +100,24 @@
       ],
       "url": "https://next-instagram-ebon.vercel.app/",
       "repository_url": "https://github.com/david-sfernandes/next-instagram",
-      "image_url": "/projects/next-instagram.webp"
+      "image_url": "/projects/next-instagram.webp",
+      "year": "2024",
+      "status": "live",
+      "featured": false,
+      "category": {
+        "pt": "Projeto pessoal",
+        "en": "Personal project"
+      },
+      "summary": {
+        "pt": "Clone do Instagram com feed, autenticação e upload de imagens em tempo real.",
+        "en": "Instagram clone with feed, authentication and real-time image uploads."
+      }
     },
     {
       "id": "project-4",
       "name": {
-        "pt": "[Em breve] TeraChat — Ambiente corporativo de imagens com IA",
-        "en": "[Coming Soon] TeraChat — Corporate AI Image Generation Platform"
+        "pt": "TeraChat — Ambiente corporativo de imagens com IA",
+        "en": "TeraChat — Corporate AI Image Generation Platform"
       },
       "description": {
         "pt": "O TeraChat é um projeto em desenvolvimento que surgiu da necessidade de um cliente por um ambiente corporativo seguro, gerenciável e personalizável para geração de imagens com inteligência artificial. A proposta é permitir que colaboradores criem imagens a partir de prompts e configurações pré-definidas, alinhadas às diretrizes e necessidades da empresa.\nA plataforma está sendo pensada de forma extensível, permitindo no futuro a integração com diferentes ferramentas e modelos de IA, como Google Nano Banana ou outros, conforme a evolução tecnológica e as demandas do negócio. O foco do projeto está em segurança, controle, escalabilidade e facilidade de uso em ambientes corporativos.",
@@ -102,7 +135,18 @@
       ],
       "url": "",
       "repository_url": "",
-      "image_url": "/projects/coming_soon.webp"
+      "image_url": "/projects/coming_soon.webp",
+      "year": "2026",
+      "status": "soon",
+      "featured": false,
+      "category": {
+        "pt": "IA",
+        "en": "AI"
+      },
+      "summary": {
+        "pt": "Ambiente corporativo para geração de imagens com IA, com controle de acesso por equipe.",
+        "en": "Corporate environment for AI image generation, with team-based access control."
+      }
     }
   ]
 }

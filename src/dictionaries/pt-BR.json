@@ -1,60 +1,143 @@
 {
   "meta": {
-    "title": "Portfolio - David Fernandes",
-    "description": "Portfólio de David Fernandes, desenvolvedor Full Stack."
+    "title": "David Fernandes — Desenvolvedor Full Stack",
+    "description": "Portfólio de David Fernandes, desenvolvedor Full Stack que constrói aplicações web, APIs e sistemas internos de ponta a ponta."
   },
   "navigation": {
-    "home": "Home",
+    "home": "Início",
     "about": "Sobre",
+    "services": "Serviços",
     "projects": "Projetos",
-    "contact": "Contato"
-  },
-  "home": {
-    "title": "Desenvolvedor\nFull Stack",
-    "description": "Sou desenvolvedor Full Stack, apaixonado por tecnologia e por construir aplicações funcionais.\nEste site reúne alguns dos meus principais projetos e experiências.",
-    "photoAlt": "Foto de perfil de David Fernandes"
-  },
-  "about": {
-    "title": "Sobre Mim",
-    "subtitle": "Aqui estão algumas características \nminhas e ferramentas que uso",
-    "cta": "Aprenda mais sobre mim",
-    "description": "Sou desenvolvedor de software **Full Stack** com experiência na construção de aplicações web modernas e escaláveis, atuando tanto no desenvolvimento de **interfaces eficientes** e **responsivas** quanto na implementação de **backends sólidos** e **bem estruturados**. Gosto de unir lógica e criatividade para criar soluções funcionais, organizadas e com foco na experiência do usuário. Encaro a programação como uma ferramenta para resolver problemas reais e transformar necessidades em produtos através da tecnologia."
-  },
-  "skills": {
-    "backend": {
-      "title": "Back-End",
-      "description": "Atuo no desenvolvimento de back-ends, criando APIs, serviços e integrações que sustentam aplicações modernas.",
-      "imageAlt": "Ilustração de servidor"
-    },
-    "frontend": {
-      "title": "Front-End",
-      "description": "Desenvolvo interfaces modernas e responsivas, sempre priorizando usabilidade, desempenho e qualidade visual.",
-      "imageAlt": "Ilustração de interface"
-    }
-  },
-  "technologies": {
-    "title": "Tecnologias",
-    "subtitle": "Conheça algumas das tecnologias que eu\nutilizo em projetos"
-  },
-  "projects": {
-    "title": "Projetos",
-    "subtitle": "Conheça alguns dos projetos\npessoais e empresariais que eu criei",
-    "visit": "Visitar",
-    "repository": "Repositório no GitHub",
-    "imageAlt": "Imagem do projeto"
-  },
-  "contact": {
-    "title": "Me acompanhe\npor aqui",
-    "copyright": "© 2026 David Fernandes - Todos os direitos reservados"
-  },
-  "options": {
-    "label": "Opções",
-    "theme": "Tema",
-    "language": "Idioma",
-    "currentLanguage": "PT"
+    "contact": "Contato",
+    "cta": "Fale comigo"
   },
   "header": {
     "toggleTheme": "Alternar tema",
-    "switchLanguage": "Mudar idioma para inglês"
+    "theme": "Tema",
+    "language": "Idioma",
+    "openMenu": "Abrir menu",
+    "closeMenu": "Fechar menu",
+    "home": "Voltar ao início"
+  },
+  "home": {
+    "available": "Disponível para novos projetos",
+    "title": "Construo software\nque *resolve* problemas reais.",
+    "description": "Sou desenvolvedor Full Stack, apaixonado por tecnologia e por construir aplicações funcionais — da modelagem do banco à interface final.",
+    "primaryCta": "Ver projetos",
+    "secondaryCta": "Entrar em contato",
+    "stats": [
+      {
+        "value": "X+",
+        "label": "anos de experiência"
+      },
+      {
+        "value": "X+",
+        "label": "projetos entregues"
+      }
+    ],
+    "role": "Desenvolvedor Full Stack",
+    "location": "Brasil · Remoto",
+    "photoAlt": "Foto de perfil de David Fernandes"
+  },
+  "techStrip": {
+    "label": "Tecnologias que uso no dia a dia"
+  },
+  "about": {
+    "eyebrow": "Sobre mim",
+    "title": "Tecnologia como ferramenta para *resolver* problemas.",
+    "description": "Sou desenvolvedor de software **Full Stack** com experiência na construção de aplicações web modernas e escaláveis, atuando tanto no desenvolvimento de **interfaces eficientes** e **responsivas** quanto na implementação de **backends sólidos** e **bem estruturados**.\n\nGosto de unir lógica e criatividade para criar soluções funcionais, organizadas e com foco na experiência do usuário. Encaro a programação como uma ferramenta para resolver problemas reais e transformar necessidades em produtos através da tecnologia."
+  },
+  "services": {
+    "eyebrow": "O que eu faço",
+    "title": "Do banco de dados à interface, *de ponta a ponta*.",
+    "description": "Cuido do projeto inteiro: arquitetura, back-end, front-end e deploy — com o mesmo cuidado em cada camada.",
+    "items": [
+      {
+        "title": "Desenvolvimento Full Stack",
+        "description": "Aplicações web completas, do modelo de dados à interface, pensadas para crescer sem virar dívida técnica.",
+        "tags": ["Next.js", "React", "Node.js", "TypeScript"]
+      },
+      {
+        "title": "Back-end & APIs",
+        "description": "Atuo no desenvolvimento de back-ends, criando APIs, serviços e integrações que sustentam aplicações modernas.",
+        "tags": ["GraphQL", "REST", "Prisma", "Autenticação"]
+      },
+      {
+        "title": "Front-end",
+        "description": "Desenvolvo interfaces modernas e responsivas, sempre priorizando usabilidade, desempenho e qualidade visual.",
+        "tags": ["React", "Tailwind CSS", "Acessibilidade", "Design systems"]
+      },
+      {
+        "title": "Dados & automação",
+        "description": "Rotinas de ETL, relatórios automatizados e integrações entre sistemas para transformar dados espalhados em informação útil.",
+        "tags": ["Python", "Airflow", "SQL", "RabbitMQ"]
+      },
+      {
+        "title": "Infra & deploy",
+        "description": "Ambientes reproduzíveis, pipelines de entrega e aplicações publicadas com monitoramento e segurança.",
+        "tags": ["Docker", "Azure", "Linux", "CI/CD"]
+      }
+    ]
+  },
+  "tools": {
+    "eyebrow": "Ferramentas",
+    "title": "As ferramentas que eu *uso* no dia a dia.",
+    "categories": {
+      "languages": "Linguagens",
+      "frontend": "Front-end",
+      "backend": "Back-end",
+      "data": "Dados",
+      "devops": "DevOps & Cloud",
+      "tools": "Produtividade & Testes"
+    }
+  },
+  "projects": {
+    "eyebrow": "Projetos",
+    "title": "Trabalho *real*, usado todos os dias.",
+    "description": "Alguns dos projetos pessoais e empresariais que eu criei — de sistemas internos a produtos SaaS.",
+    "visit": "Visitar",
+    "repository": "Repositório no GitHub",
+    "imageAlt": "Imagem do projeto",
+    "soon": "Em breve",
+    "details": "Ver detalhes",
+    "close": "Fechar",
+    "stack": "Tecnologias"
+  },
+  "contact": {
+    "eyebrow": "Contato",
+    "title": "Vamos *construir*\nalgo juntos?",
+    "description": "Conte um pouco sobre o seu projeto ou oportunidade. Respondo em até dois dias úteis.",
+    "badge": "Disponível para projetos • Vamos conversar • ",
+    "form": {
+      "name": "Nome",
+      "namePlaceholder": "Como posso te chamar?",
+      "email": "E-mail",
+      "emailPlaceholder": "voce@empresa.com",
+      "message": "Mensagem",
+      "messagePlaceholder": "Sobre o que você quer conversar?",
+      "submit": "Enviar mensagem",
+      "sending": "Enviando…",
+      "success": "Mensagem enviada! Obrigado pelo contato — respondo em breve.",
+      "errors": {
+        "invalid": "Confira os campos destacados e tente novamente.",
+        "name": "Informe seu nome.",
+        "email": "Informe um e-mail válido.",
+        "message": "Escreva uma mensagem com pelo menos 10 caracteres.",
+        "unavailable": "O envio pelo site está indisponível no momento.",
+        "error": "Não foi possível enviar agora."
+      },
+      "fallback": "Se preferir, mande um e-mail direto:"
+    }
+  },
+  "marquee": {
+    "text": "Vamos conversar"
+  },
+  "footer": {
+    "tagline": "Desenvolvedor Full Stack construindo aplicações web funcionais, do banco de dados à interface.",
+    "navigation": "Navegação",
+    "social": "Redes",
+    "copyright": "© 2026 David Fernandes. Todos os direitos reservados.",
+    "builtWith": "Feito com Next.js e Tailwind CSS",
+    "backToTop": "Voltar ao topo"
   }
 }

@@ -1,45 +1,101 @@
-import { section as Section } from "motion/react-client";
-import Image from "next/image";
+import { ArrowUpRightIcon, MailIcon } from "lucide-react";
+import { site } from "@/lib/site";
 import type { PropsWithDictionary } from "@/types/types";
-import BtnSocial from "./btn-social";
+import { Reveal } from "../motion/reveal";
+import { GitHubIcon, LinkedInIcon } from "../ui/brand-icons";
+import Emphasis from "../ui/emphasis";
+import Eyebrow from "../ui/eyebrow";
+import ContactForm from "./contact-form";
+import RotatingBadge from "./rotating-badge";
 
 export default function Contact({ dictionary }: PropsWithDictionary) {
+  const { contact } = dictionary;
+
+  const links = [
+    {
+      label: "LinkedIn",
+      handle: "in/david-sfernandes",
+      href: site.links.linkedin,
+      icon: <LinkedInIcon className="size-4" />,
+    },
+    {
+      label: "GitHub",
+      handle: "@david-sfernandes",
+      href: site.links.github,
+      icon: <GitHubIcon className="size-4" />,
+    },
+    {
+      label: "E-mail",
+      handle: site.email,
+      href: `mailto:${site.email}`,
+      icon: <MailIcon className="size-4" />,
+    },
+  ];
+
   return (
-    <Section
-      initial={{ scale: 0.9, opacity: 0 }}
-      whileInView={{ opacity: 1, scale: 1 }}
-      viewport={{ once: true, margin: "-100px" }}
-      transition={{
-        duration: 0.2,
-        scale: { type: "spring", visualDuration: 0.2, bounce: 0.4 },
-      }}
-      className="flex flex-col w-full items-center md:min-h-screen gap-6 px-6 md:px-9.5 py-3 pt-24"
-      id="contact"
-    >
-      <div className="bg-linear-30 from-foreground dark:from-black/70 to-accent dark:to-black/85 rounded-3xl h-full max-h-96 md:max-h-none w-full flex px-11 py-14 flex-1 flex-col isolate relative overflow-hidden border border-foreground/10">
-        <Image
-          src="/contact_image.svg"
-          width={400}
-          height={400}
-          className="absolute -right-20 -bottom-20 -z-1"
-          alt=""
-        />
-        <h4 className="text-white text-2xl md:text-8xl font-medium">
-          {dictionary.contact.title}
-        </h4>
-        <div className="flex flex-col md:flex-row gap-3 mt-10">
-          <BtnSocial url="https://www.linkedin.com/in/david-sfernandes/">
-            LinkedIn
-          </BtnSocial>
-          <BtnSocial url="https://github.com/david-sfernandes">
-            GitHub
-          </BtnSocial>
-          <BtnSocial url="mailto:davisou.fer@gmail.com">E-mail</BtnSocial>
-        </div>
+    <section id="contact" className="py-16 md:py-24">
+      <div className="container-page">
+        <Reveal>
+          {/* Always dark, whatever the page theme: data-theme scopes the tokens */}
+          <div
+            data-theme="dark"
+            className="relative isolate overflow-hidden rounded-4xl border border-border bg-background p-6 text-foreground sm:p-10 md:rounded-[2.5rem] lg:p-16"
+          >
+            <div aria-hidden className="absolute inset-0 -z-10">
+              <div className="absolute -top-40 -left-32 size-136 rounded-full bg-glow/15 blur-[130px]" />
+              <div className="absolute -right-40 -bottom-48 size-120 rounded-full bg-glow/15 opacity-50 blur-[130px]" />
+            </div>
+
+            <div className="grid gap-12 lg:grid-cols-[1fr_1.1fr] lg:gap-16">
+              <div className="flex flex-col gap-7">
+                <Eyebrow>{contact.eyebrow}</Eyebrow>
+                <h2 className="font-display text-5xl/[0.98] font-semibold tracking-[-0.045em] md:text-6xl/[0.98] lg:text-7xl/[0.95]">
+                  <Emphasis>{contact.title}</Emphasis>
+                </h2>
+                <p className="max-w-md text-base/relaxed text-muted">
+                  {contact.description}
+                </p>
+
+                <ul className="mt-2 border-t border-border">
+                  {links.map((link) => (
+                    <li key={link.label} className="border-b border-border">
+                      <a
+                        href={link.href}
+                        target={
+                          link.href.startsWith("http") ? "_blank" : undefined
+                        }
+                        rel="noreferrer"
+                        className="group flex items-center gap-4 py-4"
+                      >
+                        <span className="grid size-9 place-items-center rounded-full border border-border text-muted transition-colors group-hover:border-accent group-hover:text-accent">
+                          {link.icon}
+                        </span>
+                        <span className="text-sm font-medium">
+                          {link.label}
+                        </span>
+                        <span className="ml-auto truncate text-sm text-muted">
+                          {link.handle}
+                        </span>
+                        <ArrowUpRightIcon
+                          className="size-4 shrink-0 text-muted transition-transform duration-300 ease-out-soft group-hover:translate-x-0.5 group-hover:-translate-y-0.5 group-hover:text-accent"
+                          aria-hidden
+                        />
+                      </a>
+                    </li>
+                  ))}
+                </ul>
+
+                <RotatingBadge
+                  text={contact.badge}
+                  className="mt-auto hidden"
+                />
+              </div>
+
+              <ContactForm labels={contact.form} />
+            </div>
+          </div>
+        </Reveal>
       </div>
-      <p className="text-foreground/60 text-xs text-center">
-        {dictionary.contact.copyright}
-      </p>
-    </Section>
+    </section>
   );
 }

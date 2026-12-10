@@ -1,60 +1,143 @@
 {
   "meta": {
-    "title": "Portfolio - David Fernandes",
-    "description": "Portfolio of David Fernandes, Full Stack developer."
+    "title": "David Fernandes — Full Stack Developer",
+    "description": "Portfolio of David Fernandes, a Full Stack developer building web applications, APIs and internal systems end to end."
   },
   "navigation": {
     "home": "Home",
     "about": "About",
+    "services": "Services",
     "projects": "Projects",
-    "contact": "Contact"
-  },
-  "home": {
-    "title": "Full Stack\nDeveloper",
-    "description": "I am a Full Stack Developer, passionate about technology and building functional applications.\nThis website brings together some of my main projects and experiences.",
-    "photoAlt": "Profile photo of David Fernandes"
-  },
-  "about": {
-    "title": "About Me",
-    "subtitle": "Here are some of my characteristics\nand the tools I use",
-    "cta": "Learn more about me",
-    "description": "I am a **Full Stack** Software Developer with experience in building modern and scalable web applications, working both on the development of **efficient** and **responsive interfaces** and on the implementation of **solid**, **well-structured backends**. I enjoy combining logic and creativity to create functional, organized solutions focused on user experience. I see programming as a tool to solve real problems and transform needs into products through technology."
-  },
-  "skills": {
-    "backend": {
-      "title": "Back-End",
-      "description": "I work on back-end development, creating APIs, services, and integrations that support modern applications.",
-      "imageAlt": "Server illustration"
-    },
-    "frontend": {
-      "title": "Front-End",
-      "description": "I develop modern and responsive interfaces, always prioritizing usability, performance, and visual quality.",
-      "imageAlt": "Interface illustration"
-    }
-  },
-  "technologies": {
-    "title": "Technologies",
-    "subtitle": "Get to know some of the technologies\nI use in my projects"
-  },
-  "projects": {
-    "title": "Projects",
-    "subtitle": "Discover some of the personal\nand professional projects I have created",
-    "visit": "Visit",
-    "repository": "GitHub repository",
-    "imageAlt": "Project image"
-  },
-  "contact": {
-    "title": "Follow me\nhere",
-    "copyright": "© 2026 David Fernandes - All rights reserved"
-  },
-  "options": {
-    "label": "Options",
-    "theme": "Theme",
-    "language": "Language",
-    "currentLanguage": "EN"
+    "contact": "Contact",
+    "cta": "Get in touch"
   },
   "header": {
     "toggleTheme": "Toggle theme",
-    "switchLanguage": "Switch language to Portuguese"
+    "theme": "Theme",
+    "language": "Language",
+    "openMenu": "Open menu",
+    "closeMenu": "Close menu",
+    "home": "Back to the top"
+  },
+  "home": {
+    "available": "Available for new projects",
+    "title": "I build software\nthat *solves* real problems.",
+    "description": "I'm a Full Stack developer, passionate about technology and about building functional applications — from database modeling to the final interface.",
+    "primaryCta": "See projects",
+    "secondaryCta": "Get in touch",
+    "stats": [
+      {
+        "value": "X+",
+        "label": "years of experience"
+      },
+      {
+        "value": "X+",
+        "label": "projects delivered"
+      }
+    ],
+    "role": "Full Stack Developer",
+    "location": "Brazil · Remote",
+    "photoAlt": "Profile photo of David Fernandes"
+  },
+  "techStrip": {
+    "label": "Technologies I use every day"
+  },
+  "about": {
+    "eyebrow": "About me",
+    "title": "Technology as a tool to *solve* problems.",
+    "description": "I am a **Full Stack** Software Developer with experience in building modern and scalable web applications, working both on the development of **efficient** and **responsive interfaces** and on the implementation of **solid**, **well-structured backends**.\n\nI enjoy combining logic and creativity to create functional, organized solutions focused on user experience. I see programming as a tool to solve real problems and transform needs into products through technology."
+  },
+  "services": {
+    "eyebrow": "What I do",
+    "title": "From the database to the interface, *end to end*.",
+    "description": "I take care of the whole project: architecture, back-end, front-end and deployment — with the same care in every layer.",
+    "items": [
+      {
+        "title": "Full Stack Development",
+        "description": "Complete web applications, from the data model to the interface, designed to grow without turning into technical debt.",
+        "tags": ["Next.js", "React", "Node.js", "TypeScript"]
+      },
+      {
+        "title": "Back-end & APIs",
+        "description": "I work on back-end development, creating APIs, services, and integrations that support modern applications.",
+        "tags": ["GraphQL", "REST", "Prisma", "Authentication"]
+      },
+      {
+        "title": "Front-end",
+        "description": "I develop modern and responsive interfaces, always prioritizing usability, performance, and visual quality.",
+        "tags": ["React", "Tailwind CSS", "Accessibility", "Design systems"]
+      },
+      {
+        "title": "Data & automation",
+        "description": "ETL routines, automated reports and integrations between systems that turn scattered data into useful information.",
+        "tags": ["Python", "Airflow", "SQL", "RabbitMQ"]
+      },
+      {
+        "title": "Infra & deployment",
+        "description": "Reproducible environments, delivery pipelines and applications shipped with monitoring and security.",
+        "tags": ["Docker", "Azure", "Linux", "CI/CD"]
+      }
+    ]
+  },
+  "tools": {
+    "eyebrow": "Tools",
+    "title": "The tools I *reach for* every day.",
+    "categories": {
+      "languages": "Languages",
+      "frontend": "Front-end",
+      "backend": "Back-end",
+      "data": "Data",
+      "devops": "DevOps & Cloud",
+      "tools": "Productivity & Testing"
+    }
+  },
+  "projects": {
+    "eyebrow": "Projects",
+    "title": "*Real* work, used every day.",
+    "description": "Some of the personal and professional projects I have created — from internal systems to SaaS products.",
+    "visit": "Visit",
+    "repository": "GitHub repository",
+    "imageAlt": "Project image",
+    "soon": "Coming soon",
+    "details": "See details",
+    "close": "Close",
+    "stack": "Technologies"
+  },
+  "contact": {
+    "eyebrow": "Contact",
+    "title": "Shall we *build*\nsomething together?",
+    "description": "Tell me a bit about your project or opportunity. I reply within two business days.",
+    "badge": "Available for projects • Let's talk • ",
+    "form": {
+      "name": "Name",
+      "namePlaceholder": "What should I call you?",
+      "email": "Email",
+      "emailPlaceholder": "you@company.com",
+      "message": "Message",
+      "messagePlaceholder": "What would you like to talk about?",
+      "submit": "Send message",
+      "sending": "Sending…",
+      "success": "Message sent! Thanks for reaching out — I'll reply soon.",
+      "errors": {
+        "invalid": "Please check the highlighted fields and try again.",
+        "name": "Please enter your name.",
+        "email": "Please enter a valid email.",
+        "message": "Please write a message with at least 10 characters.",
+        "unavailable": "Sending from the site is unavailable right now.",
+        "error": "The message could not be sent right now."
+      },
+      "fallback": "If you prefer, email me directly:"
+    }
+  },
+  "marquee": {
+    "text": "Let's talk"
+  },
+  "footer": {
+    "tagline": "Full Stack developer building functional web applications, from the database to the interface.",
+    "navigation": "Navigation",
+    "social": "Social",
+    "copyright": "© 2026 David Fernandes. All rights reserved.",
+    "builtWith": "Built with Next.js and Tailwind CSS",
+    "backToTop": "Back to top"
   }
 }

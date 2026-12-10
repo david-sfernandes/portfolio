@@ -1,45 +1,28 @@
 import type { PropsWithDictionary } from "@/types/types";
-import SectionDescription from "../ui/section-description";
-import TitleNode from "../ui/title-node";
-import CardAboutMe from "./card-about-me";
-import CardStack from "./card-stack";
-import CardTechList from "./card-tech-list";
+import MDText from "../MDText";
+import { Reveal } from "../motion/reveal";
+import SectionHeading from "../ui/section-heading";
 
 export default function About({ dictionary }: PropsWithDictionary) {
+  const { about } = dictionary;
+
   return (
-    <section
-      className="flex flex-col w-full items-center text-center min-h-screen gap-6 px-6 md:px-10"
-      id="about"
-    >
-      <TitleNode>{dictionary.about.title}</TitleNode>
-      <SectionDescription>{dictionary.about.subtitle}</SectionDescription>
-      <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 md:grid-rows-[1fr_20px_1fr] gap-3.5 text-left">
-        <CardAboutMe
-          className="md:row-span-2 md:row-start-1 sm:col-span-2 md:col-start-1"
-          title={dictionary.about.cta}
-          content={dictionary.about.description}
+    <section id="about" className="py-20 md:py-28">
+      <div className="container-page flex flex-col items-center gap-10 md:gap-14">
+        <SectionHeading
+          layout="center"
+          eyebrow={about.eyebrow}
+          title={about.title}
         />
-        <CardStack
-          title={dictionary.skills.backend.title}
-          text={dictionary.skills.backend.description}
-          className="md:row-start-3"
-          img="/server.svg"
-          imgDark="/server-white.svg"
-          imgAlt={dictionary.skills.backend.imageAlt}
-        />
-        <CardStack
-          title={dictionary.skills.frontend.title}
-          text={dictionary.skills.frontend.description}
-          className="md:row-start-3 md:col-start-2"
-          img="/frontend.svg"
-          imgDark="/frontend-white.svg"
-          imgAlt={dictionary.skills.frontend.imageAlt}
-        />
-        <CardTechList
-          className="sm:col-span-2 md:col-span-1 md:row-span-3 md:col-start-3"
-          title={dictionary.technologies.title}
-          description={dictionary.technologies.subtitle}
-        />
+
+        <Reveal
+          delay={0.1}
+          className="flex max-w-2xl flex-col gap-6 text-center"
+        >
+          <MDText className="text-lg/relaxed text-muted text-pretty md:text-xl/relaxed">
+            {about.description}
+          </MDText>
+        </Reveal>
       </div>
     </section>
   );

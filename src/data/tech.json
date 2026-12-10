@@ -2,111 +2,141 @@
   "data": [
     {
       "name": "Azure",
-      "image": "azure.svg"
+      "image": "azure.svg",
+      "category": "devops"
     },
     {
       "name": "Git",
-      "image": "git.svg"
+      "image": "git.svg",
+      "category": "devops"
     },
     {
       "name": "Linux",
-      "image": "linux.svg"
+      "image": "linux.svg",
+      "category": "devops"
     },
     {
       "name": "React",
-      "image": "react.svg"
+      "image": "react.svg",
+      "category": "frontend"
     },
     {
       "name": "Biome",
-      "image": "biome.svg"
+      "image": "biome.svg",
+      "category": "tools"
     },
     {
       "name": "GraphQL",
-      "image": "graphql.svg"
+      "image": "graphql.svg",
+      "category": "backend"
     },
     {
       "name": "Next.js",
-      "image": "next.svg"
+      "image": "next.svg",
+      "category": "frontend",
+      "mono": true
     },
     {
       "name": "Storybook",
-      "image": "storybook.svg"
+      "image": "storybook.svg",
+      "category": "frontend"
     },
     {
       "name": "CSS",
-      "image": "css.svg"
+      "image": "css.svg",
+      "category": "languages"
     },
     {
       "name": "HTML",
-      "image": "html.svg"
+      "image": "html.svg",
+      "category": "languages"
     },
     {
       "name": "Node.js",
-      "image": "node.svg"
+      "image": "node.svg",
+      "category": "backend"
     },
     {
-      "name": "Tailwind.CSS",
-      "image": "tailwind.svg"
+      "name": "Tailwind CSS",
+      "image": "tailwind.svg",
+      "category": "frontend"
     },
     {
       "name": "Docker",
-      "image": "docker.svg"
+      "image": "docker.svg",
+      "category": "devops"
     },
     {
       "name": "HTTPie",
-      "image": "httpie.svg"
+      "image": "httpie.svg",
+      "category": "tools",
+      "mono": true
     },
     {
-      "name": "PNPM",
-      "image": "pnpm.svg"
+      "name": "pnpm",
+      "image": "pnpm.svg",
+      "category": "tools"
     },
     {
       "name": "TypeScript",
-      "image": "ts.svg"
+      "image": "ts.svg",
+      "category": "languages"
     },
     {
-      "name": "Firabase",
-      "image": "firebase.svg"
+      "name": "Firebase",
+      "image": "firebase.svg",
+      "category": "backend"
     },
     {
       "name": "Jest",
-      "image": "jest.svg"
+      "image": "jest.svg",
+      "category": "tools"
     },
     {
       "name": "PostgreSQL",
-      "image": "postgres.svg"
+      "image": "postgres.svg",
+      "category": "data"
     },
     {
-      "name": "VScode",
-      "image": "vscode.svg"
+      "name": "VS Code",
+      "image": "vscode.svg",
+      "category": "tools"
     },
     {
       "name": "GitHub",
-      "image": "github.svg"
+      "image": "github.svg",
+      "category": "devops",
+      "mono": true
     },
     {
       "name": "JavaScript",
-      "image": "js.svg"
+      "image": "js.svg",
+      "category": "languages"
     },
     {
       "name": "RabbitMQ",
-      "image": "rabbitmq.svg"
+      "image": "rabbitmq.svg",
+      "category": "backend"
     },
     {
       "name": "Prisma",
-      "image": "prisma-orm.jpg"
+      "image": "prisma-orm.jpg",
+      "category": "backend"
     },
     {
       "name": "Airflow",
-      "image": "airflow.png"
+      "image": "airflow.png",
+      "category": "data"
     },
     {
-      "name": "BetterAuth",
-      "image": "betterauth.png"
+      "name": "Better Auth",
+      "image": "betterauth.png",
+      "category": "backend"
     },
     {
       "name": "Python",
-      "image": "python.svg"
+      "image": "python.svg",
+      "category": "languages"
     }
   ]
 }

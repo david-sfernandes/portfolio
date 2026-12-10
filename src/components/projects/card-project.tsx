@@ -1,87 +1,83 @@
-import { ArrowUpRightFromSquareIcon } from "lucide-react";
-import { div as Div } from "motion/react-client";
+"use client";
+import { ArrowUpRightIcon } from "lucide-react";
 import Image from "next/image";
 import { contentKey, type Locale } from "@/lib/i18n";
 import type { Dictionary, Project } from "@/types/types";
-import TechNode from "./tech-node";
+import { Reveal } from "../motion/reveal";
+import Badge from "../ui/badge";
+import { splitProjectName } from "./project-name";
 
 export default function CardProject({
   project,
-  selectedLanguage,
   labels,
+  locale,
   index,
+  wide,
+  onOpen,
 }: {
   project: Project;
-  selectedLanguage: Locale;
   labels: Dictionary["projects"];
+  locale: Locale;
   index: number;
+  wide: boolean;
+  onOpen: () => void;
 }) {
-  const lang = contentKey(selectedLanguage);
-  const duration = 0.4 + index * 0.1;
-  const name = project.name[lang];
+  const lang = contentKey(locale);
+  const { title } = splitProjectName(project.name[lang]);
+  const featured = project.featured;
 
   return (
-    <Div
-      className="card-layout card-project"
-      initial={{ opacity: 0, scale: 0.7 }}
-      whileInView={{ opacity: 1, scale: 1 }}
-      viewport={{ once: true, margin: "-150px" }}
-      transition={{
-        duration: duration,
-        scale: { type: "spring", visualDuration: duration, bounce: 0.5 },
-      }}
-    >
-      <div className="w-full aspect-video overflow-hidden rounded-xl">
-        <Image
-          className="object-cover size-full"
-          src={project.image_url}
-          width={440}
-          height={640}
-          alt={`${labels.imageAlt}: ${name}`}
-        />
-      </div>
-      <h5>{name}</h5>
-      <p>{project.description[lang]}</p>
-      <div className="tech-list">
-        {project.tech_list.map((tech) => (
-          <TechNode key={`${project.id}-${tech.toLowerCase()}`}>
-            {tech}
-          </TechNode>
-        ))}
-      </div>
-      <div className="flex w-full gap-2.5">
-        <a href={project.url} className="visit-btn">
-          {labels.visit}
-          <ArrowUpRightFromSquareIcon
-            className="text-background/80 size-4.5 mt-0.5"
-            aria-hidden
-          />
-        </a>
-        {project.repository_url && (
-          <a
-            href={project.repository_url}
-            className="repo-btn"
-            aria-label={labels.repository}
-            title={labels.repository}
+    <Reveal delay={(index % 2) * 0.1} className={wide ? "md:col-span-2" : ""}>
+      <button
+        type="button"
+        onClick={onOpen}
+        aria-haspopup="dialog"
+        aria-label={`${labels.details}: ${title}`}
+        className={`group flex h-full w-full flex-col gap-2 rounded-[1.75rem] border border-border bg-surface p-2 text-left transition-[transform,box-shadow,border-color] duration-500 ease-out-soft hover:-translate-y-1 hover:border-border-strong hover:shadow-[0_30px_60px_-30px_rgb(0_0_0/0.3)] ${wide ? "md:grid md:grid-cols-[0.85fr_1.35fr]" : ""}`}
+      >
+        <div className="flex flex-1 flex-col gap-4 p-4 md:p-6">
+          <div className="flex items-start justify-between gap-3">
+            <div className="flex flex-wrap gap-1.5">
+              {project.status === "soon" && (
+                <Badge tone="accent">{labels.soon}</Badge>
+              )}
+              <Badge>{project.category[lang]}</Badge>
+              <Badge>{project.year}</Badge>
+            </div>
+            <span className="grid size-10 shrink-0 place-items-center rounded-full border border-border bg-background text-muted transition-[background-color,color,border-color,rotate] duration-500 ease-out-soft group-hover:rotate-45 group-hover:border-accent group-hover:bg-accent group-hover:text-accent-foreground">
+              <ArrowUpRightIcon className="size-4" aria-hidden />
+            </span>
+          </div>
+
+          <h3
+            className={`font-display font-semibold tracking-[-0.03em] text-balance ${featured ? "text-3xl md:text-4xl" : "text-2xl md:text-3xl"}`}
           >
-            {/* Swapped with CSS so the server render matches the theme */}
-            <Image
-              src="/github.svg"
-              width={24}
-              height={24}
-              className="size-6 dark:hidden"
-              alt=""
-            />
-            <Image
-              src="/github-white.svg"
-              width={24}
-              height={24}
-              className="size-6 hidden dark:block"
-              alt=""
-            />
-          </a>
-        )}
-      </div>
-    </Div>
+            {title}
+          </h3>
+          <p className="text-sm/relaxed text-muted text-pretty md:text-base/relaxed">
+            {project.summary[lang]}
+          </p>
+          <p className="mt-auto pt-2 text-xs text-muted">
+            {project.tech_list.slice(0, 4).join(" · ")}
+          </p>
+        </div>
+
+        <div
+          className={`relative overflow-hidden rounded-[1.25rem] border border-border bg-surface-2 ${wide ? "aspect-[16/10] md:aspect-auto md:min-h-80" : "aspect-[16/10]"}`}
+        >
+          <Image
+            src={project.image_url}
+            alt={`${labels.imageAlt}: ${title}`}
+            fill
+            sizes={
+              wide
+                ? "(min-width: 768px) 700px, 100vw"
+                : "(min-width: 768px) 560px, 100vw"
+            }
+            className="object-cover object-top transition-transform duration-700 ease-out-soft group-hover:scale-[1.04]"
+          />
+        </div>
+      </button>
+    </Reveal>
   );
 }
